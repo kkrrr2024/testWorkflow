@@ -1,0 +1,14 @@
+name: First Workflow
+
+on: 
+  workflow_dispatch: # 手動で実行できるようにする設定
+
+jobs:
+  build:
+    runs-on: ubuntu-latest # 実行するサーバー環境（Linux）
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4 # リポジトリのコードを読み込む処理
+
+      - name: Run a hello-world script
+        run: echo "はじめてのGitHub Actions成功！" # 実行したいコマンド
